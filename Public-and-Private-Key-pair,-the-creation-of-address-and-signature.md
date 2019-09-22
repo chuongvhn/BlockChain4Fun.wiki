@@ -1,2 +1,2 @@
 # Public key to Bitcoin Address
-![public key to BTC address](https://1drv.ms/u/s!AuEaZDrUeCBuhroTH-HHP1s17fvJCA?e=baTUIQ)
+![](https://1drv.ms/u/s!AuEaZDrUeCBuhroTHRYuo-XsfV0VIg?e=lWCltZ)
